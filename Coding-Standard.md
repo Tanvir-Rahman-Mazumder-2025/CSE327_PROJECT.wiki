@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/Tanvir-Rahman-Mazumder-2025/CSE327_PROJECT/blob/main/Coding%20Standard.pdf
+https://github.com/Tanvir-Rahman-Mazumder-2025/CSE327_PROJECT/blob/main/Coding%20Standard.pdf
