@@ -19,8 +19,8 @@
 
 | Action                    | Member(s)                      | Deadline          |
 |---------------------------|--------------------------------|-------------------|
-| Documentation Tool        |  Tanvir Rahman Mazumder        | 10/07/2025        |
-| Documentation Tool        |  Tanvir Hossain Sakif          | 10/07/2025        |
-| Coding Standard           |  Rezuan Islam Samir            | 10/07/2025        |
-| Coding Standard           |  Sajidul Abedin                | 10/07/2025        |
+| Documentation Tool        |  Tanvir Rahman Mazumder        | 13/07/2025        |
+| Documentation Tool        |  Tanvir Hossain Sakif          | 13/07/2025        |
+| Coding Standard           |  Rezuan Islam Samir            | 13/07/2025        |
+| Coding Standard           |  Sajidul Abedin                | 13/07/2025        |
 
