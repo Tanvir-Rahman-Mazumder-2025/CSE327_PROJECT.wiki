@@ -11,3 +11,7 @@
 # Class Diagram
 
 <img width="960" height="373" alt="bookstore_class_diagram" src="https://github.com/user-attachments/assets/17a9bd7b-ce86-4c1e-832e-a8b7f10900cf" />
+
+# Use Case Diagram 
+
+<img width="1124" height="791" alt="Use Case Diagram" src="https://github.com/user-attachments/assets/4d20391d-efb2-436f-98f4-b7ff06eeb921" />
