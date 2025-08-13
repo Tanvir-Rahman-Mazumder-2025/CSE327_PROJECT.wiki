@@ -6,3 +6,8 @@
 # Sequence Diagram
 
 <img width="530" height="993" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/cee7f9f3-1a4a-4fc9-ad8e-044e27d1b599" />
+
+
+# Class Diagram
+
+<img width="960" height="373" alt="bookstore_class_diagram" src="https://github.com/user-attachments/assets/17a9bd7b-ce86-4c1e-832e-a8b7f10900cf" />
